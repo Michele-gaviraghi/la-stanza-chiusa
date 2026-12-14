@@ -1,0 +1,32 @@
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>La stanza chiusa - Escape Room</title>
+    <style>
+        h2 { color: black; font-size: 55px; background-color: darkgrey; padding: 55px; }
+        h1 { color: black; font-size: 55px; background-color: darkgrey; padding: 55px; }
+        p { text-align: center; }
+        .centrato { text-align: center; }
+    </style>
+	
+    <script src="script.js" defer></script>
+</head>
+<body style="background-color: black; color: white;">
+    <h1 style="text-align: center">la stanza chiusa</h1>
+    <p style="font-size: 35px;">cerca di risolvere l'enigma e di uscire prima possibile.</p>
+    <img style="display: block; margin: 0 auto;" src="foto.jpg" alt="Descrizione immagine" width="267">
+    <div class="puzzle">
+        <h2 style="text-align: center">L'Enigma della Porta Bloccata</h2>
+        <p style="font-size: 35px">sei in una stanza non ci sono finestre però c'è una luce molto grande che sfarfalla con un ordine preciso (._.._..._....) e poi ricomincia da capo la porta si apre con un lucchetto con 4 numeri. </p>
+    </div>
+    <p style="font-size: 35px;">trova il codice e inseriscilo qui per uscire</p>
+    <div class="centrato">
+        <input type="text" id="codice" maxlength="4">
+        <button id="verifica">Inserisci codice</button>
+    </div>
+    <div class="centrato">
+        <button id="successivo">Vai alla pagina successiva</button>
+    </div>
+    <p id="messaggio"></p>
+</body>
+</html>
